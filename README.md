@@ -1,3 +1,5 @@
+![Hakari Atsuko (Swimsuit) wallpaper preview](assets/loading.jpg)
+
 # Hakari Atsuko (Swimsuit)
 
 A Blue Archive web wallpaper for Wallpaper Engine.
